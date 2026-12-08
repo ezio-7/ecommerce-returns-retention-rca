@@ -1,0 +1,8 @@
+root_cause,returns,pct_returns,refunds,reverse_logistics_cost,total_leakage
+A. Sizing & fit information,1748,36.3,3974105.0,226638.0,4200742.0
+B. Courier handling (SwiftShip),481,10.0,1312967.0,62107.0,1375074.0
+C. Late delivery,251,5.2,580764.0,32614.0,613378.0
+D. Listing accuracy (images/specs),464,9.6,1156248.0,60019.0,1216267.0
+E. Promo-driven bracketing,441,9.2,744720.0,57069.0,801789.0
+F. Product quality / QC,809,16.8,2526209.0,105468.0,2631677.0
+"G. Other (changed mind, wrong item, n/a)",624,13.0,1573870.0,81659.0,1655528.0

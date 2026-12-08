@@ -1,0 +1,7 @@
+segment,customers,pct_customers,avg_orders,avg_net_sales,pct_net_sales,avg_item_return_rate_pct
+One-and-Done,2998,33.5,1.0,5155.0,18.1,3.2
+Serial Returners,1642,18.3,1.26,5734.0,11.0,71.8
+At Risk (lapsed repeaters),1595,17.8,2.74,14650.0,27.4,10.1
+Loyal,1209,13.5,2.72,14549.0,20.6,10.8
+New - Yet to Repeat,852,9.5,1.0,5281.0,5.3,3.0
+Champions,653,7.3,4.43,22819.0,17.5,12.4

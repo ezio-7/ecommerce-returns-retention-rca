@@ -1,0 +1,8 @@
+category,brand,items_sold,items_returned,return_rate_pct,size_fit_share_pct
+Apparel,Loomline,3082,1242,40.3,68.3
+Footwear,Loomline,695,278,40.0,70.5
+Apparel,UrbanThread,1187,239,20.13,34.7
+Apparel,Northwind Co,1027,206,20.06,39.3
+Apparel,Vastra,1175,228,19.4,40.8
+Footwear,Peakstep,833,157,18.85,40.8
+Footwear,StrideOn,772,133,17.23,40.6

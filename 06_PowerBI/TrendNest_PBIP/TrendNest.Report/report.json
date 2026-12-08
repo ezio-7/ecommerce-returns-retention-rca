@@ -1,0 +1,382 @@
+{
+  "config": "{\"version\": \"5.43\", \"themeCollection\": {}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "name": "ReportSection1",
+      "displayName": "Executive Overview",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F4F6FA'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 1000,
+          "width": 900,
+          "height": 62,
+          "config": "{\"name\": \"75fc1747f13f4318a4b7\", \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Returns & Customer Retention - Executive Overview\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F3864\"}}]}, {\"textRuns\": [{\"value\": \"TrendNest (fictional) | synthetic data, Jan 2024 - Jun 2025\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#666666\"}}]}]}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 1000, \"width\": 900, \"height\": 62, \"tabOrder\": 1000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 940,
+          "y": 10,
+          "z": 2000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"5de9290ef4c84c5581b7\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Date.Period\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Period\"}, \"Name\": \"Date.Period\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Period'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 940, \"y\": 10, \"z\": 2000, \"width\": 160, \"height\": 58, \"tabOrder\": 2000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 1105,
+          "y": 10,
+          "z": 3000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"6f98b224daa44760865f\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"products.category\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"products\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1105, \"y\": 10, \"z\": 3000, \"width\": 160, \"height\": 58, \"tabOrder\": 3000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 4000,
+          "width": 300,
+          "height": 110,
+          "config": "{\"name\": \"28591cd623f9403d8022\", \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Item Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Item return rate'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 4000, \"width\": 300, \"height\": 110, \"tabOrder\": 4000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 332,
+          "y": 80,
+          "z": 5000,
+          "width": 300,
+          "height": 110,
+          "config": "{\"name\": \"a413b43fc7904e469b9c\", \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Repeat Purchase Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Repeat Purchase Rate\"}, \"Name\": \"_Measures.Repeat Purchase Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Repeat purchase rate'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 332, \"y\": 80, \"z\": 5000, \"width\": 300, \"height\": 110, \"tabOrder\": 5000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 644,
+          "y": 80,
+          "z": 6000,
+          "width": 300,
+          "height": 110,
+          "config": "{\"name\": \"f34ea1d6000846f4bbce\", \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Revenue After Refunds (Cr)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Revenue After Refunds (Cr)\"}, \"Name\": \"_Measures.Revenue After Refunds (Cr)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue after refunds (INR)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 644, \"y\": 80, \"z\": 6000, \"width\": 300, \"height\": 110, \"tabOrder\": 6000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 956,
+          "y": 80,
+          "z": 7000,
+          "width": 300,
+          "height": 110,
+          "config": "{\"name\": \"5608481775af47fbb240\", \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.On Time Delivery %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"On Time Delivery %\"}, \"Name\": \"_Measures.On Time Delivery %\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-time delivery'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 956, \"y\": 80, \"z\": 7000, \"width\": 300, \"height\": 110, \"tabOrder\": 7000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 200,
+          "z": 8000,
+          "width": 615,
+          "height": 250,
+          "config": "{\"name\": \"80dc8d8588a94e20acff\", \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date.MonthStart\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Item Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MonthStart\"}, \"Name\": \"Date.MonthStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Item return rate by month (jump from Oct-24)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 200, \"z\": 8000, \"width\": 615, \"height\": 250, \"tabOrder\": 8000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 645,
+          "y": 200,
+          "z": 9000,
+          "width": 615,
+          "height": 250,
+          "config": "{\"name\": \"d6383ad00964458c8fa6\", \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date.MonthStart\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.On Time Delivery %\"}, {\"queryRef\": \"_Measures.SLA Target\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MonthStart\"}, \"Name\": \"Date.MonthStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On Time Delivery %\"}, \"Name\": \"_Measures.On Time Delivery %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"SLA Target\"}, \"Name\": \"_Measures.SLA Target\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-time delivery % vs 90% SLA'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 645, \"y\": 200, \"z\": 9000, \"width\": 615, \"height\": 250, \"tabOrder\": 9000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 460,
+          "z": 10000,
+          "width": 1240,
+          "height": 245,
+          "config": "{\"name\": \"9e6bc88fb70844aabfa8\", \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date.MonthStart\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Revenue After Refunds (Lakh)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"MonthStart\"}, \"Name\": \"Date.MonthStart\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Revenue After Refunds (Lakh)\"}, \"Name\": \"_Measures.Revenue After Refunds (Lakh)\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue after refunds by month (INR lakh) - Jun-25 refunds provisional'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 460, \"z\": 10000, \"width\": 1240, \"height\": 245, \"tabOrder\": 10000}}]}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection2",
+      "displayName": "Return Drivers",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F4F6FA'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 1000,
+          "width": 900,
+          "height": 62,
+          "config": "{\"name\": \"a2612f18a3e84ecfadb1\", \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Return Drivers\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F3864\"}}]}, {\"textRuns\": [{\"value\": \"Top 3 reasons cause 65% of returns; one brand returns at 2x its peers\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#666666\"}}]}]}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 1000, \"width\": 900, \"height\": 62, \"tabOrder\": 1000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 940,
+          "y": 10,
+          "z": 2000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"d3ec67b8b9a24fd0a268\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Date.Period\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Period\"}, \"Name\": \"Date.Period\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Period'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 940, \"y\": 10, \"z\": 2000, \"width\": 160, \"height\": 58, \"tabOrder\": 2000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 1105,
+          "y": 10,
+          "z": 3000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"18fb5a1c6d254ef19436\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"products.category\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"products\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1105, \"y\": 10, \"z\": 3000, \"width\": 160, \"height\": 58, \"tabOrder\": 3000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 4000,
+          "width": 760,
+          "height": 300,
+          "config": "{\"name\": \"eeecb760480949998280\", \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"returns.return_reason\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Return Share %\"}], \"Y2\": [{\"queryRef\": \"_Measures.Returns Cumulative %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"returns\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"return_reason\"}, \"Name\": \"returns.return_reason\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Return Share %\"}, \"Name\": \"_Measures.Return Share %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Returns Cumulative %\"}, \"Name\": \"_Measures.Returns Cumulative %\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Return Share %\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Pareto of return reasons (bars = share, line = cumulative)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 4000, \"width\": 760, \"height\": 300, \"tabOrder\": 4000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 790,
+          "y": 80,
+          "z": 5000,
+          "width": 470,
+          "height": 300,
+          "config": "{\"name\": \"1b898b7e408a416eb62e\", \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"products.category\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Item Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"products\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Return Rate\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}]}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Item return rate by category (red = above 20%)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 790, \"y\": 80, \"z\": 5000, \"width\": 470, \"height\": 300, \"tabOrder\": 5000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 390,
+          "z": 6000,
+          "width": 620,
+          "height": 315,
+          "config": "{\"name\": \"21cd9317ed1c4b9eb783\", \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"products.category\"}, {\"queryRef\": \"products.brand\"}, {\"queryRef\": \"_Measures.Items Sold\"}, {\"queryRef\": \"_Measures.Item Return Rate\"}, {\"queryRef\": \"_Measures.Size Fit Share of Returns\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"products\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"brand\"}, \"Name\": \"products.brand\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Items Sold\"}, \"Name\": \"_Measures.Items Sold\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Size Fit Share of Returns\"}, \"Name\": \"_Measures.Size Fit Share of Returns\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"values\": [{\"properties\": {\"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Brand Alert\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}], \"metadata\": \"_Measures.Item Return Rate\"}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Brands - shaded rows exceed 30% return rate'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 390, \"z\": 6000, \"width\": 620, \"height\": 315, \"tabOrder\": 6000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 390,
+          "z": 7000,
+          "width": 610,
+          "height": 315,
+          "config": "{\"name\": \"d1d7ba21ab7a419e84d5\", \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"returns.return_reason\", \"active\": true}], \"Columns\": [{\"queryRef\": \"products.category\"}], \"Values\": [{\"queryRef\": \"_Measures.Items Returned\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"returns\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"products\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"return_reason\"}, \"Name\": \"returns.return_reason\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Items Returned\"}, \"Name\": \"_Measures.Items Returned\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Returns: reason x category'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 390, \"z\": 7000, \"width\": 610, \"height\": 315, \"tabOrder\": 7000}}]}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection3",
+      "displayName": "Delivery Performance",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F4F6FA'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 1000,
+          "width": 900,
+          "height": 62,
+          "config": "{\"name\": \"ea101e4eb7eb4c86a87e\", \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Delivery Performance\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F3864\"}}]}, {\"textRuns\": [{\"value\": \"SwiftShip (from Oct-24) misses the 90% SLA and drives damage returns\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#666666\"}}]}]}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 1000, \"width\": 900, \"height\": 62, \"tabOrder\": 1000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 940,
+          "y": 10,
+          "z": 2000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"fbf625e53da94e8dbfa9\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Date.Period\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Period\"}, \"Name\": \"Date.Period\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Period'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 940, \"y\": 10, \"z\": 2000, \"width\": 160, \"height\": 58, \"tabOrder\": 2000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 1105,
+          "y": 10,
+          "z": 3000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"0c66168a0d07449d980a\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"products.category\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"products\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1105, \"y\": 10, \"z\": 3000, \"width\": 160, \"height\": 58, \"tabOrder\": 3000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 4000,
+          "width": 1240,
+          "height": 250,
+          "config": "{\"name\": \"21db7c2a9b26419eb31d\", \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"orders.period\"}, {\"queryRef\": \"orders.courier\"}, {\"queryRef\": \"_Measures.Delivered Orders\"}, {\"queryRef\": \"_Measures.On Time Delivery %\"}, {\"queryRef\": \"_Measures.SLA Status\"}, {\"queryRef\": \"_Measures.Avg Days Late (when late)\"}, {\"queryRef\": \"_Measures.Item Return Rate\"}, {\"queryRef\": \"_Measures.Damaged Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"orders\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"period\"}, \"Name\": \"orders.period\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"courier\"}, \"Name\": \"orders.courier\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Delivered Orders\"}, \"Name\": \"_Measures.Delivered Orders\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On Time Delivery %\"}, \"Name\": \"_Measures.On Time Delivery %\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"SLA Status\"}, \"Name\": \"_Measures.SLA Status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Avg Days Late (when late)\"}, \"Name\": \"_Measures.Avg Days Late (when late)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Damaged Return Rate\"}, \"Name\": \"_Measures.Damaged Return Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Courier scorecard - before vs after the Oct-24 switch'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 4000, \"width\": 1240, \"height\": 250, \"tabOrder\": 4000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 340,
+          "z": 5000,
+          "width": 615,
+          "height": 365,
+          "config": "{\"name\": \"ae43d225c07a4baa9c20\", \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"orders.courier\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.On Time Delivery %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"orders\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"courier\"}, \"Name\": \"orders.courier\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On Time Delivery %\"}, \"Name\": \"_Measures.On Time Delivery %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On Time Delivery %\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Courier SLA\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}]}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-time delivery % by courier (red = below 85%)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 340, \"z\": 5000, \"width\": 615, \"height\": 365, \"tabOrder\": 5000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 645,
+          "y": 340,
+          "z": 6000,
+          "width": 615,
+          "height": 365,
+          "config": "{\"name\": \"145bfbbaf75f4e2c82ca\", \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"orders.warehouse\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.On Time Delivery %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"orders\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"warehouse\"}, \"Name\": \"orders.warehouse\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On Time Delivery %\"}, \"Name\": \"_Measures.On Time Delivery %\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"On Time Delivery %\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Courier SLA\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}]}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'On-time delivery % by warehouse'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 645, \"y\": 340, \"z\": 6000, \"width\": 615, \"height\": 365, \"tabOrder\": 6000}}]}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection4",
+      "displayName": "Customer Retention",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F4F6FA'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 1000,
+          "width": 900,
+          "height": 62,
+          "config": "{\"name\": \"d4e7278c434d4864901e\", \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Customer Retention\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F3864\"}}]}, {\"textRuns\": [{\"value\": \"A bad first order is the strongest predictor that a customer will not come back\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#666666\"}}]}]}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 1000, \"width\": 900, \"height\": 62, \"tabOrder\": 1000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 2000,
+          "width": 620,
+          "height": 625,
+          "config": "{\"name\": \"456fae33ae324ee38d3e\", \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"customers.cohort_month\", \"active\": true}], \"Columns\": [{\"queryRef\": \"Cohort Offset.MonthNumber\"}], \"Values\": [{\"queryRef\": \"_Measures.Cohort Retention %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customers\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Cohort Offset\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cohort_month\"}, \"Name\": \"customers.cohort_month\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"MonthNumber\"}, \"Name\": \"Cohort Offset.MonthNumber\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"Cohort Retention %\"}, \"Name\": \"_Measures.Cohort Retention %\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"values\": [{\"properties\": {\"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Cohort Cell Color\"}}}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Cohort Font Color\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}], \"metadata\": \"_Measures.Cohort Retention %\"}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cohort retention: % of cohort ordering in month M+n'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 2000, \"width\": 620, \"height\": 625, \"tabOrder\": 2000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 80,
+          "z": 3000,
+          "width": 610,
+          "height": 200,
+          "config": "{\"name\": \"bb2efeab2da74830adb9\", \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"customers.first_order_experience\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Repeat Purchase Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customers\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"first_order_experience\"}, \"Name\": \"customers.first_order_experience\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repeat Purchase Rate\"}, \"Name\": \"_Measures.Repeat Purchase Rate\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Experience\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}]}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Repeat purchase rate by first-order experience'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 80, \"z\": 3000, \"width\": 610, \"height\": 200, \"tabOrder\": 3000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 290,
+          "z": 4000,
+          "width": 610,
+          "height": 200,
+          "config": "{\"name\": \"590fccf9ee8c4673b8a3\", \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"customers.cohort_quarter\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Repeat Within 90 Days %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customers\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cohort_quarter\"}, \"Name\": \"customers.cohort_quarter\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repeat Within 90 Days %\"}, \"Name\": \"_Measures.Repeat Within 90 Days %\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Quarter\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}]}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'90-day repeat rate by acquisition quarter'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 290, \"z\": 4000, \"width\": 610, \"height\": 200, \"tabOrder\": 4000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 650,
+          "y": 500,
+          "z": 5000,
+          "width": 610,
+          "height": 205,
+          "config": "{\"name\": \"6cf1f602d75843d2aed7\", \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"customers.segment\"}, {\"queryRef\": \"_Measures.Customer Count\"}, {\"queryRef\": \"_Measures.Net Sales\"}, {\"queryRef\": \"_Measures.Item Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customers\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"segment\"}, \"Name\": \"customers.segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Customer Count\"}, \"Name\": \"_Measures.Customer Count\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Net Sales\"}, \"Name\": \"_Measures.Net Sales\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Customer Count\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Customer segments'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 500, \"z\": 5000, \"width\": 610, \"height\": 205, \"tabOrder\": 5000}}]}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "name": "ReportSection5",
+      "displayName": "Leakage & Promotions",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720,
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F4F6FA'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "filters": "[]",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 8,
+          "z": 1000,
+          "width": 900,
+          "height": 62,
+          "config": "{\"name\": \"8993ee570d2a48839334\", \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Revenue Leakage & Promotions\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F3864\"}}]}, {\"textRuns\": [{\"value\": \"Refunds + reverse logistics by root cause, and what discount-acquired customers do next\", \"textStyle\": {\"fontSize\": \"11pt\", \"color\": \"#666666\"}}]}]}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 8, \"z\": 1000, \"width\": 900, \"height\": 62, \"tabOrder\": 1000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 940,
+          "y": 10,
+          "z": 2000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"ff485ca58a4f4b678b29\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Date.Period\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Period\"}, \"Name\": \"Date.Period\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Period'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 940, \"y\": 10, \"z\": 2000, \"width\": 160, \"height\": 58, \"tabOrder\": 2000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 1105,
+          "y": 10,
+          "z": 3000,
+          "width": 160,
+          "height": 58,
+          "config": "{\"name\": \"7eee2b026a86409f8ab6\", \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"products.category\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"products\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"category\"}, \"Name\": \"products.category\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Category'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1105, \"y\": 10, \"z\": 3000, \"width\": 160, \"height\": 58, \"tabOrder\": 3000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 80,
+          "z": 4000,
+          "width": 760,
+          "height": 400,
+          "config": "{\"name\": \"f28062b23654440fbb55\", \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"returns.root_cause\", \"active\": true}], \"Y\": [{\"queryRef\": \"_Measures.Revenue Leakage (Lakh)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"returns\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"root_cause\"}, \"Name\": \"returns.root_cause\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Revenue Leakage (Lakh)\"}, \"Name\": \"_Measures.Revenue Leakage (Lakh)\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Revenue Leakage (Lakh)\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"_Measures\"}}, \"Property\": \"Color Root Cause\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}]}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue leakage by root cause (INR lakh)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 80, \"z\": 4000, \"width\": 760, \"height\": 400, \"tabOrder\": 4000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 790,
+          "y": 80,
+          "z": 5000,
+          "width": 470,
+          "height": 110,
+          "config": "{\"name\": \"8d2f4f34fff4475f8f31\", \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"_Measures.Revenue Leakage\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Revenue Leakage\"}, \"Name\": \"_Measures.Revenue Leakage\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total revenue leakage'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 790, \"y\": 80, \"z\": 5000, \"width\": 470, \"height\": 110, \"tabOrder\": 5000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 790,
+          "y": 200,
+          "z": 6000,
+          "width": 470,
+          "height": 280,
+          "config": "{\"name\": \"10d77eac994047e492e3\", \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"customers.acquisition_coupon\"}, {\"queryRef\": \"_Measures.Customer Count\"}, {\"queryRef\": \"_Measures.Repeat Purchase Rate\"}, {\"queryRef\": \"_Measures.Item Return Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"customers\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"_Measures\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"acquisition_coupon\"}, \"Name\": \"customers.acquisition_coupon\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Customer Count\"}, \"Name\": \"_Measures.Customer Count\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Repeat Purchase Rate\"}, \"Name\": \"_Measures.Repeat Purchase Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Item Return Rate\"}, \"Name\": \"_Measures.Item Return Rate\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Customer Count\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Acquisition coupon impact'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 790, \"y\": 200, \"z\": 6000, \"width\": 470, \"height\": 280, \"tabOrder\": 6000}}]}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 495,
+          "z": 7000,
+          "width": 1240,
+          "height": 210,
+          "config": "{\"name\": \"09683be600784cf18184\", \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Recommended actions\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"14pt\", \"color\": \"#1F3864\"}}]}, {\"textRuns\": [{\"value\": \"1. Re-grade Loomline sizing + fit badge + exchange-first (Category)  |  2. Courier SLA scorecard + packaging standard (Logistics)\", \"textStyle\": {\"fontSize\": \"11pt\"}}]}, {\"textRuns\": [{\"value\": \"3. 48-hour service recovery after a bad first order (CRM)  |  4. Deep-discount guardrails against bracketing (Marketing)\", \"textStyle\": {\"fontSize\": \"11pt\"}}]}, {\"textRuns\": [{\"value\": \"5. Structured return-reason codes + Home Decor listing QA (CX / Catalogue)  -  together worth about INR 63 lakh a year\", \"textStyle\": {\"fontSize\": \"11pt\"}}]}]}}]}}, \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 495, \"z\": 7000, \"width\": 1240, \"height\": 210, \"tabOrder\": 7000}}]}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}

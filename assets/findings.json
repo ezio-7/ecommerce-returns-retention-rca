@@ -1,0 +1,67 @@
+{
+  "company": "TrendNest (fictional)",
+  "period": "Jan 2024 - Jun 2025",
+  "kpi": {
+    "total_orders": 16485.0,
+    "active_customers": 8953.0,
+    "net_sales": 85226986.0,
+    "refunds": 11868882.0,
+    "reverse_logistics_cost": 625574.0,
+    "revenue_after_refunds": 73358104.0,
+    "item_return_rate_pct": 17.21,
+    "value_return_rate_pct": 13.93,
+    "repeat_purchase_rate_pct": 42.34,
+    "on_time_delivery_pct": 81.76
+  },
+  "pre": {
+    "item_return_rate": 12.0,
+    "value_return_rate": 10.4,
+    "on_time": 89.8
+  },
+  "post": {
+    "item_return_rate": 20.3,
+    "value_return_rate": 16.1,
+    "on_time": 76.9
+  },
+  "repeat_90d": {
+    "pre_avg": 42.8,
+    "q4_2024": 31.9,
+    "q1_2025": 40.1
+  },
+  "top2_reasons_share": 53.5,
+  "top3_reasons_share": 65.1,
+  "total_leakage": 12494455,
+  "opportunities": {
+    "R1 Loomline size standardisation + fit finder": {
+      "items": 3498,
+      "current_rate_pct": 40.7,
+      "target_rate_pct": 19.7,
+      "returns_avoided_annual": 977,
+      "savings_annual_inr": 2198387
+    },
+    "R2 Courier SLA & packaging (SwiftShip)": {
+      "items": 8508,
+      "current_rate_pct": 22.4,
+      "target_rate_pct": 17.9,
+      "returns_avoided_annual": 516,
+      "savings_annual_inr": 1318975
+    },
+    "R3 Home Decor listing accuracy": {
+      "items": 653,
+      "current_rate_pct": 10.7,
+      "target_rate_pct": 2.5,
+      "returns_avoided_annual": 71,
+      "savings_annual_inr": 160043
+    },
+    "R4 FESTIVE50 redesign / bracketing controls": {
+      "items": 2070,
+      "current_rate_pct": 36.3,
+      "target_rate_pct": 20.0,
+      "returns_avoided_annual": 449,
+      "savings_annual_inr": 704591
+    }
+  },
+  "total_return_savings_annual": 4381996,
+  "retention_upside_annual": 1895931,
+  "aov": 5175.0
+}

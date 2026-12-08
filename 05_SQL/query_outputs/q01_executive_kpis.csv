@@ -1,0 +1,2 @@
+total_orders,active_customers,net_sales,refunds,reverse_logistics_cost,revenue_after_refunds,item_return_rate_pct,value_return_rate_pct,repeat_purchase_rate_pct,on_time_delivery_pct
+16485,8953,85226986.0,11868882.0,625574.0,73358104.0,17.21,13.93,42.34,81.76

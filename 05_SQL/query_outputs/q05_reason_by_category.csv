@@ -1,0 +1,50 @@
+category,return_reason,returns,pct_within_category
+Accessories,Damaged/Defective,59,23.4
+Accessories,Quality not as expected,56,22.2
+Accessories,Not as described,49,19.4
+Accessories,Changed mind,36,14.3
+Accessories,Wrong item delivered,18,7.1
+Accessories,Arrived late / No longer needed,15,6.0
+Accessories,Ordered multiple sizes/variants,14,5.6
+Accessories,Not specified,5,2.0
+Apparel,Size/Fit issue,1364,56.5
+Apparel,Quality not as expected,257,10.6
+Apparel,Changed mind,205,8.5
+Apparel,Damaged/Defective,171,7.1
+Apparel,Not as described,139,5.8
+Apparel,Arrived late / No longer needed,105,4.3
+Apparel,Ordered multiple sizes/variants,77,3.2
+Apparel,Wrong item delivered,69,2.9
+Apparel,Not specified,29,1.2
+Beauty,Damaged/Defective,111,39.9
+Beauty,Changed mind,52,18.7
+Beauty,Wrong item delivered,33,11.9
+Beauty,Ordered multiple sizes/variants,32,11.5
+Beauty,Quality not as expected,25,9.0
+Beauty,Arrived late / No longer needed,23,8.3
+Beauty,Not specified,2,0.7
+Electronics,Damaged/Defective,220,43.7
+Electronics,Quality not as expected,65,12.9
+Electronics,Changed mind,56,11.1
+Electronics,Arrived late / No longer needed,43,8.5
+Electronics,Not as described,42,8.3
+Electronics,Ordered multiple sizes/variants,37,7.3
+Electronics,Wrong item delivered,33,6.5
+Electronics,Not specified,8,1.6
+Footwear,Size/Fit issue,384,52.5
+Footwear,Quality not as expected,86,11.7
+Footwear,Damaged/Defective,80,10.9
+Footwear,Changed mind,66,9.0
+Footwear,Ordered multiple sizes/variants,30,4.1
+Footwear,Not as described,29,4.0
+Footwear,Arrived late / No longer needed,28,3.8
+Footwear,Wrong item delivered,22,3.0
+Footwear,Not specified,7,1.0
+Home & Kitchen,Not as described,205,32.2
+Home & Kitchen,Damaged/Defective,190,29.9
+Home & Kitchen,Quality not as expected,67,10.5
+Home & Kitchen,Changed mind,62,9.7
+Home & Kitchen,Ordered multiple sizes/variants,38,6.0
+Home & Kitchen,Arrived late / No longer needed,37,5.8
+Home & Kitchen,Wrong item delivered,29,4.6
+Home & Kitchen,Not specified,8,1.3

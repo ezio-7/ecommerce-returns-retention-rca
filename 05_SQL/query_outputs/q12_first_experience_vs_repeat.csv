@@ -1,0 +1,5 @@
+first_order_experience,customers,repeat_purchase_rate_pct
+1. Smooth first order,4999,54.4
+2. Late delivery only,864,35.6
+3. Faulty return (size/damage/etc.),1214,29.5
+4. Late AND faulty return,419,11.0

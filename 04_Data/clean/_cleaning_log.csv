@@ -1,0 +1,24 @@
+step,table,rule_id,issue,action,rows_affected
+1,customers,DQ-01,Exact duplicate customer rows,Removed duplicates,140
+2,customers,DQ-02,"State stored as abbreviation (MH, KA...)",Mapped to full state name,322
+3,customers,DQ-03,City casing / trailing spaces,Trimmed and title-cased,392
+4,customers,DQ-04,Missing email,Flagged as 'unknown' (kept: not needed for analysis),254
+5,products,DQ-05,Category casing / whitespace ('apparel '),Standardised to master category list,40
+6,products,DQ-06,Missing unit cost,Imputed from category median cost ratio,12
+7,orders,DQ-07,Duplicate order rows (double ingestion),Removed duplicates,181
+8,orders,DQ-08,"Internal test orders (TEST-*, customer C000000)",Excluded,35
+9,orders,DQ-09,Mixed date formats (DD/MM/YYYY vs ISO),Parsed both formats to ISO date,1500
+10,orders,DQ-09b,Same order_id loaded twice with different date format,Kept first record per order_id,39
+11,orders,DQ-10,Cancelled orders (never shipped),Excluded from delivery/return metrics,88
+12,orders,DQ-11,Delivery date earlier than order date,Set delivery date to NULL; excluded from delivery KPIs,25
+13,orders,DQ-12,Coupon code casing (festive50 vs FESTIVE50),Upper-cased,77
+14,order_items,DQ-13,Line items of cancelled/test orders,Excluded (referential integrity),145
+15,order_items,DQ-14,Zero / negative quantity,Excluded as invalid,65
+16,order_items,DQ-15,Unit price > 3x catalogue price (decimal shift),Replaced with catalogue price,15
+17,returns,DQ-16,Duplicate return records (same return_id),Kept first record per return_id,110
+18,returns,DQ-17,Return linked to excluded/invalid line item,Excluded (orphan),43
+19,returns,DQ-18,"Free-text reason variants ('too small', 'damaged'...)",Mapped to 8 standard reason codes,700
+20,returns,DQ-19,Missing return reason,Labelled 'Not specified',59
+21,returns,DQ-20,Refund greater than amount paid,Capped at line net sales (flag for Finance),29
+22,returns,DQ-21,Return requested before order date,Excluded as invalid,30
+23,customers,DQ-22,Customers with no valid order,Excluded from customer metrics,47

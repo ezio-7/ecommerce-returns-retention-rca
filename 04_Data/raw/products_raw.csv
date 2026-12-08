@@ -1,0 +1,329 @@
+product_id,product_name,category,sub_category,brand,unit_price,unit_cost,launch_date
+P1001,Loomline Men Tops Prime,Apparel,Men Tops,Loomline,1599.0,771.16,2024-09-01
+P1002,Loomline Men Tops Pro,Apparel,Men Tops,Loomline,2239.0,1103.39,2024-09-01
+P1003,Loomline Men Tops Classic,Apparel,Men Tops,Loomline,2399.0,1141.31,2024-09-01
+P1004,Northwind Co Men Tops Essential,Apparel,Men Tops,Northwind Co,1619.0,790.73,2023-09-20
+P1005,Northwind Co Men Tops Lite,Apparel,Men Tops,Northwind Co,2109.0,,2023-05-05
+P1006,Northwind Co Men Tops Classic,Apparel,Men Tops,Northwind Co,1069.0,439.08,2022-08-21
+P1007,Northwind Co Men Tops Pro,Apparel,Men Tops,Northwind Co,2569.0,1215.72,2023-01-20
+P1008,Northwind Co Men Tops Classic,Apparel,Men Tops,Northwind Co,1389.0,674.19,2022-12-07
+P1009,Vastra Men Tops Pro,Apparel,Men Tops,Vastra,2439.0,1090.24,2022-09-25
+P1010,Vastra Men Tops Classic,Apparel,Men Tops,Vastra,609.0,284.08,2023-01-25
+P1011,Vastra Men Tops Flex,Apparel,Men Tops,Vastra,2359.0,1024.57,2023-05-08
+P1012,Vastra Men Tops Lite,Apparel,Men Tops,Vastra,1429.0,603.11,2023-10-20
+P1013,Vastra Men Tops Lite,Apparel,Men Tops,Vastra,819.0,348.42,2022-11-06
+P1014,Vastra Men Tops Lite,Apparel,Men Tops,Vastra,2169.0,1040.99,2022-06-15
+P1015,UrbanThread Men Tops Prime,Apparel,Men Tops,UrbanThread,1279.0,610.63,2022-10-29
+P1016,UrbanThread Men Tops Flex,Apparel,Men Tops,UrbanThread,1469.0,685.18,2022-08-15
+P1017,UrbanThread Men Tops Prime,Apparel,Men Tops,UrbanThread,849.0,344.41,2023-06-21
+P1018,UrbanThread Men Tops Prime,Apparel,Men Tops,UrbanThread,2469.0,1156.64,2023-08-11
+P1019,UrbanThread Men Tops Essential,Apparel,Men Tops,UrbanThread,2449.0,1117.2,2022-11-19
+P1020,Loomline Women Tops Pro,Apparel,Women Tops,Loomline,849.0,394.92,2024-09-01
+P1021,Loomline Women Tops Classic,Apparel,Women Tops,Loomline,1679.0,765.41,2024-09-01
+P1022,Loomline Women Tops Essential,apparel ,Women Tops,Loomline,2409.0,1095.67,2024-09-01
+P1023,Loomline Women Tops Essential,Apparel,Women Tops,Loomline,1899.0,821.04,2024-09-01
+P1024,Northwind Co Women Tops Flex,Apparel,Women Tops,Northwind Co,1589.0,701.97,2023-11-15
+P1025,Northwind Co Women Tops Classic,Apparel,Women Tops,Northwind Co,2629.0,1078.54,2023-08-02
+P1026,Northwind Co Women Tops Flex,Apparel,Women Tops,Northwind Co,1199.0,557.02,2023-07-22
+P1027,Northwind Co Women Tops Essential,Apparel,Women Tops,Northwind Co,1889.0,877.98,2023-06-18
+P1028,Northwind Co Women Tops Lite,Apparel,Women Tops,Northwind Co,1509.0,633.82,2022-09-12
+P1029,Vastra Women Tops Classic,Apparel,Women Tops,Vastra,559.0,262.74,2023-10-03
+P1030,Vastra Women Tops Classic,Apparel,Women Tops,Vastra,1649.0,742.21,2022-10-20
+P1031,Vastra Women Tops Prime,Apparel,Women Tops,Vastra,879.0,,2023-02-22
+P1032,Vastra Women Tops Pro,Apparel,Women Tops,Vastra,1449.0,669.04,2023-07-19
+P1033,Vastra Women Tops Classic,Apparel,Women Tops,Vastra,1399.0,581.45,2022-06-03
+P1034,Vastra Women Tops Flex,Apparel,Women Tops,Vastra,2899.0,1356.66,2023-05-08
+P1035,UrbanThread Women Tops Pro,Apparel,Women Tops,UrbanThread,2919.0,1370.53,2023-07-04
+P1036,UrbanThread Women Tops Prime,Apparel,Women Tops,UrbanThread,1619.0,669.74,2022-09-15
+P1037,UrbanThread Women Tops Classic,Apparel,Women Tops,UrbanThread,2759.0,1167.64,2023-06-30
+P1038,UrbanThread Women Tops Prime,Apparel,Women Tops,UrbanThread,1259.0,529.93,2023-03-18
+P1039,Loomline Dresses Classic,Apparel,Dresses,Loomline,2639.0,1239.67,2024-09-01
+P1040,Loomline Dresses Prime,Apparel,Dresses,Loomline,1579.0,728.64,2024-09-01
+P1041,Loomline Dresses Classic,Apparel,Dresses,Loomline,1959.0,808.28,2024-09-01
+P1042,Loomline Dresses Essential,Apparel,Dresses,Loomline,1539.0,629.06,2024-09-01
+P1043,Loomline Dresses Pro,apparel ,Dresses,Loomline,1729.0,722.73,2024-09-01
+P1044,Northwind Co Dresses Essential,apparel ,Dresses,Northwind Co,759.0,319.05,2023-08-25
+P1045,Northwind Co Dresses Essential,Apparel,Dresses,Northwind Co,2809.0,1225.34,2022-05-17
+P1046,Northwind Co Dresses Classic,Apparel,Dresses,Northwind Co,1979.0,972.22,2023-06-17
+P1047,Northwind Co Dresses Prime,Apparel,Dresses,Northwind Co,1699.0,700.75,2023-03-11
+P1048,Vastra Dresses Lite,apparel ,Dresses,Vastra,1729.0,789.21,2023-02-28
+P1049,Vastra Dresses Prime,apparel ,Dresses,Vastra,1679.0,730.1,2022-06-16
+P1050,Vastra Dresses Flex,Apparel,Dresses,Vastra,1799.0,732.09,2023-07-03
+P1051,Vastra Dresses Classic,Apparel,Dresses,Vastra,2559.0,1068.7,2023-03-27
+P1052,UrbanThread Dresses Classic,Apparel,Dresses,UrbanThread,1879.0,874.68,2023-06-06
+P1053,UrbanThread Dresses Essential,Apparel,Dresses,UrbanThread,1199.0,564.04,2023-07-16
+P1054,UrbanThread Dresses Classic,apparel ,Dresses,UrbanThread,2419.0,1179.12,2023-06-03
+P1055,UrbanThread Dresses Classic,Apparel,Dresses,UrbanThread,1069.0,486.33,2023-07-21
+P1056,UrbanThread Dresses Prime,apparel ,Dresses,UrbanThread,1429.0,682.69,2023-06-09
+P1057,UrbanThread Dresses Flex,apparel ,Dresses,UrbanThread,1289.0,555.79,2023-08-09
+P1058,Loomline Jeans Essential,Apparel,Jeans,Loomline,1139.0,557.25,2024-09-01
+P1059,Loomline Jeans Essential,Apparel,Jeans,Loomline,909.0,403.74,2024-09-01
+P1060,Loomline Jeans Classic,Apparel,Jeans,Loomline,2979.0,1445.56,2024-09-01
+P1061,Loomline Jeans Flex,apparel ,Jeans,Loomline,2369.0,1149.94,2024-09-01
+P1062,Loomline Jeans Flex,Apparel,Jeans,Loomline,1799.0,779.75,2024-09-01
+P1063,Northwind Co Jeans Lite,apparel ,Jeans,Northwind Co,2149.0,888.62,2022-09-18
+P1064,Northwind Co Jeans Lite,Apparel,Jeans,Northwind Co,2369.0,1159.18,2023-05-04
+P1065,Northwind Co Jeans Classic,Apparel,Jeans,Northwind Co,1099.0,527.3,2023-07-06
+P1066,Vastra Jeans Pro,Apparel,Jeans,Vastra,879.0,403.41,2022-10-03
+P1067,Vastra Jeans Pro,apparel ,Jeans,Vastra,2689.0,,2023-11-07
+P1068,Vastra Jeans Flex,Apparel,Jeans,Vastra,2439.0,1097.71,2023-06-03
+P1069,UrbanThread Jeans Pro,Apparel,Jeans,UrbanThread,529.0,220.52,2023-09-11
+P1070,UrbanThread Jeans Flex,Apparel,Jeans,UrbanThread,2189.0,986.3,2023-07-25
+P1071,UrbanThread Jeans Prime,Apparel,Jeans,UrbanThread,2229.0,942.82,2023-09-24
+P1072,UrbanThread Jeans Classic,Apparel,Jeans,UrbanThread,2509.0,1183.01,2023-01-05
+P1073,Loomline Ethnic Wear Lite,Apparel,Ethnic Wear,Loomline,829.0,404.95,2024-09-01
+P1074,Loomline Ethnic Wear Classic,Apparel,Ethnic Wear,Loomline,1489.0,643.38,2024-09-01
+P1075,Loomline Ethnic Wear Essential,Apparel,Ethnic Wear,Loomline,1719.0,844.04,2024-09-01
+P1076,Loomline Ethnic Wear Essential,apparel ,Ethnic Wear,Loomline,1219.0,595.16,2024-09-01
+P1077,Loomline Ethnic Wear Essential,apparel ,Ethnic Wear,Loomline,559.0,258.29,2024-09-01
+P1078,Northwind Co Ethnic Wear Classic,Apparel,Ethnic Wear,Northwind Co,759.0,336.02,2022-10-16
+P1079,Northwind Co Ethnic Wear Essential,Apparel,Ethnic Wear,Northwind Co,2909.0,,2023-08-30
+P1080,Northwind Co Ethnic Wear Lite,Apparel,Ethnic Wear,Northwind Co,2509.0,1193.35,2023-03-31
+P1081,Northwind Co Ethnic Wear Classic,Apparel,Ethnic Wear,Northwind Co,539.0,258.53,2022-11-19
+P1082,Northwind Co Ethnic Wear Pro,Apparel,Ethnic Wear,Northwind Co,2489.0,1126.94,2023-03-14
+P1083,Vastra Ethnic Wear Prime,Apparel,Ethnic Wear,Vastra,2669.0,1180.05,2022-12-22
+P1084,Vastra Ethnic Wear Flex,apparel ,Ethnic Wear,Vastra,1429.0,662.59,2022-12-24
+P1085,Vastra Ethnic Wear Pro,Apparel,Ethnic Wear,Vastra,2669.0,1140.48,2023-04-04
+P1086,Vastra Ethnic Wear Flex,Apparel,Ethnic Wear,Vastra,1089.0,521.08,2023-03-19
+P1087,Vastra Ethnic Wear Flex,Apparel,Ethnic Wear,Vastra,759.0,348.0,2022-10-03
+P1088,Vastra Ethnic Wear Pro,Apparel,Ethnic Wear,Vastra,859.0,371.89,2023-10-26
+P1089,UrbanThread Ethnic Wear Flex,Apparel,Ethnic Wear,UrbanThread,859.0,360.69,2022-06-29
+P1090,UrbanThread Ethnic Wear Classic,Apparel,Ethnic Wear,UrbanThread,1209.0,502.21,2023-01-07
+P1091,UrbanThread Ethnic Wear Classic,Apparel,Ethnic Wear,UrbanThread,549.0,,2022-10-24
+P1092,UrbanThread Ethnic Wear Essential,Apparel,Ethnic Wear,UrbanThread,629.0,293.28,2023-04-02
+P1093,UrbanThread Ethnic Wear Pro,Apparel,Ethnic Wear,UrbanThread,1479.0,666.15,2022-08-17
+P1094,UrbanThread Ethnic Wear Flex,Apparel,Ethnic Wear,UrbanThread,2689.0,1099.57,2022-09-07
+P1095,StrideOn Sneakers Pro,Footwear,Sneakers,StrideOn,1669.0,846.39,2023-08-21
+P1096,StrideOn Sneakers Pro,Footwear,Sneakers,StrideOn,2339.0,1139.94,2023-07-13
+P1097,StrideOn Sneakers Flex,Footwear,Sneakers,StrideOn,2739.0,1460.83,2023-11-04
+P1098,StrideOn Sneakers Lite,Footwear,Sneakers,StrideOn,989.0,454.85,2023-10-06
+P1099,Peakstep Sneakers Flex,Footwear,Sneakers,Peakstep,3919.0,2147.44,2022-09-02
+P1100,Peakstep Sneakers Prime,Footwear,Sneakers,Peakstep,3769.0,1938.2,2023-01-06
+P1101,Peakstep Sneakers Classic,Footwear,Sneakers,Peakstep,3679.0,1852.77,2022-10-07
+P1102,Peakstep Sneakers Flex,Footwear,Sneakers,Peakstep,2699.0,1339.46,2022-05-30
+P1103,Peakstep Sneakers Essential,Footwear,Sneakers,Peakstep,2219.0,1057.68,2022-11-06
+P1104,Peakstep Sneakers Lite,Footwear,Sneakers,Peakstep,1319.0,648.54,2023-03-30
+P1105,Loomline Sneakers Pro,Footwear,Sneakers,Loomline,2159.0,1050.65,2024-09-01
+P1106,Loomline Sneakers Lite,Footwear,Sneakers,Loomline,2009.0,1041.82,2024-09-01
+P1107,Loomline Sneakers Lite,footwear ,Sneakers,Loomline,1899.0,1034.74,2024-09-01
+P1108,Loomline Sneakers Flex,Footwear,Sneakers,Loomline,4189.0,2022.6,2024-09-01
+P1109,Loomline Sneakers Lite,footwear ,Sneakers,Loomline,2779.0,1486.36,2024-09-01
+P1110,StrideOn Formal Shoes Essential,Footwear,Formal Shoes,StrideOn,3779.0,1939.73,2022-11-26
+P1111,StrideOn Formal Shoes Pro,Footwear,Formal Shoes,StrideOn,1869.0,878.88,2023-02-02
+P1112,StrideOn Formal Shoes Essential,Footwear,Formal Shoes,StrideOn,3369.0,1560.56,2022-10-10
+P1113,StrideOn Formal Shoes Essential,Footwear,Formal Shoes,StrideOn,3069.0,1603.77,2022-07-30
+P1114,Peakstep Formal Shoes Flex,Footwear,Formal Shoes,Peakstep,1109.0,514.29,2023-02-07
+P1115,Peakstep Formal Shoes Prime,Footwear,Formal Shoes,Peakstep,4349.0,2215.24,2023-08-28
+P1116,Peakstep Formal Shoes Prime,Footwear,Formal Shoes,Peakstep,3689.0,2009.04,2022-05-13
+P1117,Loomline Formal Shoes Pro,Footwear,Formal Shoes,Loomline,2979.0,1368.87,2024-09-01
+P1118,Loomline Formal Shoes Pro,Footwear,Formal Shoes,Loomline,3079.0,1559.5,2024-09-01
+P1119,Loomline Formal Shoes Pro,Footwear,Formal Shoes,Loomline,2919.0,1449.57,2024-09-01
+P1120,StrideOn Sandals Flex,Footwear,Sandals,StrideOn,3629.0,1811.65,2023-02-08
+P1121,StrideOn Sandals Classic,Footwear,Sandals,StrideOn,3019.0,1394.7,2022-09-03
+P1122,StrideOn Sandals Prime,Footwear,Sandals,StrideOn,1229.0,633.9,2022-06-20
+P1123,StrideOn Sandals Flex,Footwear,Sandals,StrideOn,2349.0,1214.72,2023-10-14
+P1124,StrideOn Sandals Prime,Footwear,Sandals,StrideOn,2029.0,1067.77,2022-09-17
+P1125,Peakstep Sandals Lite,Footwear,Sandals,Peakstep,1799.0,866.12,2022-09-05
+P1126,Peakstep Sandals Classic,Footwear,Sandals,Peakstep,1379.0,749.64,2022-06-03
+P1127,Peakstep Sandals Lite,Footwear,Sandals,Peakstep,2419.0,1265.06,2022-10-08
+P1128,Peakstep Sandals Flex,Footwear,Sandals,Peakstep,2849.0,1504.36,2022-06-10
+P1129,Peakstep Sandals Lite,Footwear,Sandals,Peakstep,2569.0,1409.52,2023-09-14
+P1130,Peakstep Sandals Flex,Footwear,Sandals,Peakstep,3449.0,1592.91,2022-08-07
+P1131,Loomline Sandals Flex,Footwear,Sandals,Loomline,3159.0,1460.07,2024-09-01
+P1132,Loomline Sandals Classic,Footwear,Sandals,Loomline,2979.0,1344.21,2024-09-01
+P1133,Loomline Sandals Prime,footwear ,Sandals,Loomline,2479.0,1320.17,2024-09-01
+P1134,Loomline Sandals Flex,Footwear,Sandals,Loomline,1889.0,933.6,2024-09-01
+P1135,Voltix Headphones Flex,Electronics,Headphones,Voltix,2999.0,2470.82,2023-02-12
+P1136,Voltix Headphones Flex,Electronics,Headphones,Voltix,1349.0,1132.02,2023-04-24
+P1137,Voltix Headphones Flex,Electronics,Headphones,Voltix,2839.0,2040.11,2022-09-15
+P1138,Voltix Headphones Essential,Electronics,Headphones,Voltix,8989.0,7221.94,2023-11-19
+P1139,SonicArc Headphones Flex,Electronics,Headphones,SonicArc,8109.0,5997.17,2023-10-12
+P1140,SonicArc Headphones Flex,electronics ,Headphones,SonicArc,1629.0,1193.93,2023-11-16
+P1141,SonicArc Headphones Pro,Electronics,Headphones,SonicArc,8229.0,5823.18,2022-09-16
+P1142,SonicArc Headphones Classic,electronics ,Headphones,SonicArc,449.0,357.64,2022-11-23
+P1143,SonicArc Headphones Flex,Electronics,Headphones,SonicArc,7289.0,6082.73,2023-11-03
+P1144,Chargio Headphones Prime,Electronics,Headphones,Chargio,889.0,752.75,2022-11-16
+P1145,Chargio Headphones Prime,Electronics,Headphones,Chargio,7039.0,5861.55,2022-08-07
+P1146,Chargio Headphones Pro,Electronics,Headphones,Chargio,739.0,533.18,2023-03-17
+P1147,Voltix Smartwatches Essential,Electronics,Smartwatches,Voltix,6809.0,5683.99,2023-02-18
+P1148,Voltix Smartwatches Prime,Electronics,Smartwatches,Voltix,1729.0,1265.83,2022-12-08
+P1149,Voltix Smartwatches Classic,Electronics,Smartwatches,Voltix,2729.0,2333.05,2022-10-10
+P1150,Voltix Smartwatches Essential,Electronics,Smartwatches,Voltix,5659.0,4516.7,2022-10-24
+P1151,Voltix Smartwatches Pro,Electronics,Smartwatches,Voltix,759.0,616.83,2023-11-01
+P1152,SonicArc Smartwatches Classic,Electronics,Smartwatches,SonicArc,1889.0,1380.16,2023-05-05
+P1153,SonicArc Smartwatches Lite,Electronics,Smartwatches,SonicArc,8829.0,7277.89,2022-12-30
+P1154,SonicArc Smartwatches Essential,Electronics,Smartwatches,SonicArc,5869.0,4252.91,2022-07-23
+P1155,SonicArc Smartwatches Pro,Electronics,Smartwatches,SonicArc,8529.0,6756.42,2023-01-28
+P1156,SonicArc Smartwatches Essential,electronics ,Smartwatches,SonicArc,6419.0,5448.02,2023-07-09
+P1157,SonicArc Smartwatches Essential,electronics ,Smartwatches,SonicArc,1679.0,1284.48,2023-03-14
+P1158,Chargio Smartwatches Flex,electronics ,Smartwatches,Chargio,1419.0,1057.69,2023-03-07
+P1159,Chargio Smartwatches Essential,Electronics,Smartwatches,Chargio,3019.0,2407.09,2023-09-17
+P1160,Chargio Smartwatches Flex,Electronics,Smartwatches,Chargio,5859.0,4486.65,2023-04-03
+P1161,Chargio Smartwatches Flex,Electronics,Smartwatches,Chargio,2269.0,1705.06,2023-04-12
+P1162,Chargio Smartwatches Pro,electronics ,Smartwatches,Chargio,709.0,550.16,2023-01-01
+P1163,Chargio Smartwatches Classic,Electronics,Smartwatches,Chargio,2339.0,1848.42,2023-04-08
+P1164,Voltix Chargers & Cables Essential,Electronics,Chargers & Cables,Voltix,6439.0,5175.54,2023-01-25
+P1165,Voltix Chargers & Cables Prime,Electronics,Chargers & Cables,Voltix,3119.0,2456.73,2023-07-15
+P1166,Voltix Chargers & Cables Essential,Electronics,Chargers & Cables,Voltix,4109.0,3115.7,2023-02-04
+P1167,Voltix Chargers & Cables Prime,Electronics,Chargers & Cables,Voltix,4809.0,4040.9,2022-08-29
+P1168,Voltix Chargers & Cables Essential,Electronics,Chargers & Cables,Voltix,8319.0,6515.13,2022-08-05
+P1169,SonicArc Chargers & Cables Essential,Electronics,Chargers & Cables,SonicArc,3099.0,2414.39,2022-09-03
+P1170,SonicArc Chargers & Cables Classic,Electronics,Chargers & Cables,SonicArc,1399.0,1165.86,2022-08-12
+P1171,SonicArc Chargers & Cables Classic,electronics ,Chargers & Cables,SonicArc,879.0,662.88,2023-10-22
+P1172,SonicArc Chargers & Cables Prime,Electronics,Chargers & Cables,SonicArc,1889.0,1544.94,2023-06-26
+P1173,Chargio Chargers & Cables Prime,Electronics,Chargers & Cables,Chargio,529.0,442.04,2023-03-29
+P1174,Chargio Chargers & Cables Classic,Electronics,Chargers & Cables,Chargio,3599.0,2863.84,2022-10-24
+P1175,Chargio Chargers & Cables Lite,Electronics,Chargers & Cables,Chargio,1429.0,1216.81,2023-02-16
+P1176,Chargio Chargers & Cables Prime,Electronics,Chargers & Cables,Chargio,8959.0,6723.82,2023-03-21
+P1177,Voltix Speakers Prime,Electronics,Speakers,Voltix,6469.0,5188.0,2022-11-06
+P1178,Voltix Speakers Prime,Electronics,Speakers,Voltix,489.0,383.33,2023-04-25
+P1179,Voltix Speakers Prime,Electronics,Speakers,Voltix,1809.0,1505.93,2023-08-05
+P1180,Voltix Speakers Flex,Electronics,Speakers,Voltix,8909.0,7420.26,2023-08-30
+P1181,Voltix Speakers Essential,Electronics,Speakers,Voltix,8919.0,6884.81,2023-01-20
+P1182,Voltix Speakers Pro,Electronics,Speakers,Voltix,3779.0,3098.14,2023-09-13
+P1183,SonicArc Speakers Lite,Electronics,Speakers,SonicArc,4129.0,2995.61,2023-03-04
+P1184,SonicArc Speakers Flex,Electronics,Speakers,SonicArc,1949.0,1381.77,2023-07-16
+P1185,SonicArc Speakers Pro,Electronics,Speakers,SonicArc,2399.0,1867.55,2023-08-15
+P1186,Chargio Speakers Classic,Electronics,Speakers,Chargio,4639.0,3432.92,2023-01-02
+P1187,Chargio Speakers Flex,electronics ,Speakers,Chargio,7649.0,6144.19,2023-10-16
+P1188,Chargio Speakers Prime,Electronics,Speakers,Chargio,6159.0,4379.45,2022-12-04
+P1189,Chargio Speakers Prime,Electronics,Speakers,Chargio,3549.0,2678.78,2022-09-24
+P1190,Chargio Speakers Pro,Electronics,Speakers,Chargio,7659.0,6294.98,2023-01-29
+P1191,Chargio Speakers Lite,Electronics,Speakers,Chargio,7729.0,6522.43,2023-03-02
+P1192,Casa Verde Cookware Flex,Home & Kitchen,Cookware,Casa Verde,2469.0,1314.66,2023-09-25
+P1193,Casa Verde Cookware Essential,Home & Kitchen,Cookware,Casa Verde,2139.0,1083.51,2022-08-06
+P1194,Casa Verde Cookware Flex,Home & Kitchen,Cookware,Casa Verde,1769.0,998.41,2022-05-13
+P1195,Casa Verde Cookware Lite,Home & Kitchen,Cookware,Casa Verde,959.0,494.92,2023-11-28
+P1196,Casa Verde Cookware Flex,Home & Kitchen,Cookware,Casa Verde,389.0,211.73,2022-12-21
+P1197,Hearthly Cookware Essential,Home & Kitchen,Cookware,Hearthly,2509.0,1318.69,2023-06-10
+P1198,Hearthly Cookware Essential,Home & Kitchen,Cookware,Hearthly,2899.0,1748.09,2023-11-28
+P1199,Hearthly Cookware Flex,Home & Kitchen,Cookware,Hearthly,2589.0,1498.4,2022-12-06
+P1200,Hearthly Cookware Essential,Home & Kitchen,Cookware,Hearthly,3639.0,2186.87,2023-03-05
+P1201,NestCraft Cookware Flex,Home & Kitchen,Cookware,NestCraft,3189.0,1618.58,2023-03-15
+P1202,NestCraft Cookware Lite,Home & Kitchen,Cookware,NestCraft,3009.0,1672.53,2022-08-28
+P1203,NestCraft Cookware Flex,home & kitchen ,Cookware,NestCraft,2719.0,1640.38,2023-04-09
+P1204,NestCraft Cookware Prime,Home & Kitchen,Cookware,NestCraft,1369.0,790.6,2022-08-21
+P1205,NestCraft Cookware Classic,Home & Kitchen,Cookware,NestCraft,1579.0,788.72,2023-11-30
+P1206,Casa Verde Home Decor Flex,Home & Kitchen,Home Decor,Casa Verde,2109.0,1151.82,2022-09-15
+P1207,Casa Verde Home Decor Pro,Home & Kitchen,Home Decor,Casa Verde,3919.0,2282.05,2022-05-20
+P1208,Casa Verde Home Decor Pro,Home & Kitchen,Home Decor,Casa Verde,609.0,355.18,2023-04-12
+P1209,Casa Verde Home Decor Lite,Home & Kitchen,Home Decor,Casa Verde,3719.0,1856.03,2023-01-20
+P1210,Casa Verde Home Decor Flex,Home & Kitchen,Home Decor,Casa Verde,1679.0,851.29,2022-08-21
+P1211,Hearthly Home Decor Prime,Home & Kitchen,Home Decor,Hearthly,2799.0,1623.73,2022-09-24
+P1212,Hearthly Home Decor Prime,Home & Kitchen,Home Decor,Hearthly,3499.0,2040.25,2022-10-07
+P1213,Hearthly Home Decor Pro,Home & Kitchen,Home Decor,Hearthly,479.0,269.87,2022-07-03
+P1214,NestCraft Home Decor Flex,Home & Kitchen,Home Decor,NestCraft,319.0,181.67,2022-07-31
+P1215,NestCraft Home Decor Prime,Home & Kitchen,Home Decor,NestCraft,409.0,242.75,2023-02-12
+P1216,NestCraft Home Decor Pro,Home & Kitchen,Home Decor,NestCraft,2779.0,1636.29,2023-04-18
+P1217,Casa Verde Bedding Flex,Home & Kitchen,Bedding,Casa Verde,1589.0,838.81,2022-09-14
+P1218,Casa Verde Bedding Lite,Home & Kitchen,Bedding,Casa Verde,2479.0,,2023-03-22
+P1219,Casa Verde Bedding Pro,Home & Kitchen,Bedding,Casa Verde,3579.0,1804.99,2022-07-27
+P1220,Hearthly Bedding Lite,Home & Kitchen,Bedding,Hearthly,2949.0,1783.74,2023-05-22
+P1221,Hearthly Bedding Prime,Home & Kitchen,Bedding,Hearthly,1399.0,713.56,2022-08-29
+P1222,Hearthly Bedding Pro,Home & Kitchen,Bedding,Hearthly,2429.0,1389.62,2023-04-14
+P1223,Hearthly Bedding Classic,Home & Kitchen,Bedding,Hearthly,2499.0,1488.61,2022-05-13
+P1224,Hearthly Bedding Lite,Home & Kitchen,Bedding,Hearthly,2139.0,1144.77,2023-04-23
+P1225,NestCraft Bedding Pro,Home & Kitchen,Bedding,NestCraft,549.0,272.82,2023-05-17
+P1226,NestCraft Bedding Essential,Home & Kitchen,Bedding,NestCraft,1979.0,1054.34,2022-06-02
+P1227,NestCraft Bedding Flex,Home & Kitchen,Bedding,NestCraft,1849.0,1068.2,2022-07-15
+P1228,Casa Verde Storage Lite,Home & Kitchen,Storage,Casa Verde,1349.0,702.64,2023-01-28
+P1229,Casa Verde Storage Flex,Home & Kitchen,Storage,Casa Verde,1499.0,829.32,2022-07-09
+P1230,Casa Verde Storage Pro,Home & Kitchen,Storage,Casa Verde,3049.0,1728.41,2022-07-02
+P1231,Casa Verde Storage Flex,Home & Kitchen,Storage,Casa Verde,1409.0,747.44,2022-12-31
+P1232,Casa Verde Storage Lite,Home & Kitchen,Storage,Casa Verde,869.0,457.23,2023-07-18
+P1233,Hearthly Storage Prime,Home & Kitchen,Storage,Hearthly,2379.0,1382.72,2023-07-13
+P1234,Hearthly Storage Lite,Home & Kitchen,Storage,Hearthly,1919.0,1159.88,2022-07-30
+P1235,Hearthly Storage Prime,Home & Kitchen,Storage,Hearthly,2799.0,1663.39,2023-07-10
+P1236,Hearthly Storage Pro,Home & Kitchen,Storage,Hearthly,3209.0,1786.9,2023-03-09
+P1237,Hearthly Storage Essential,Home & Kitchen,Storage,Hearthly,679.0,407.46,2023-04-03
+P1238,Hearthly Storage Lite,Home & Kitchen,Storage,Hearthly,2199.0,1097.18,2022-06-18
+P1239,NestCraft Storage Pro,Home & Kitchen,Storage,NestCraft,679.0,354.48,2022-06-03
+P1240,NestCraft Storage Flex,Home & Kitchen,Storage,NestCraft,539.0,297.4,2023-11-09
+P1241,NestCraft Storage Classic,Home & Kitchen,Storage,NestCraft,1459.0,740.12,2023-03-18
+P1242,NestCraft Storage Prime,Home & Kitchen,Storage,NestCraft,1719.0,982.93,2023-11-03
+P1243,NestCraft Storage Flex,Home & Kitchen,Storage,NestCraft,1059.0,570.12,2023-10-29
+P1244,NestCraft Storage Classic,home & kitchen ,Storage,NestCraft,1839.0,932.98,2023-06-13
+P1245,Glowra Skincare Classic,beauty ,Skincare,Glowra,1749.0,700.74,2023-09-01
+P1246,Glowra Skincare Pro,Beauty,Skincare,Glowra,1079.0,425.67,2023-11-16
+P1247,Glowra Skincare Flex,Beauty,Skincare,Glowra,1599.0,608.94,2023-03-11
+P1248,PureLeaf Skincare Flex,Beauty,Skincare,PureLeaf,639.0,264.97,2023-06-02
+P1249,PureLeaf Skincare Prime,Beauty,Skincare,PureLeaf,609.0,264.57,2023-03-04
+P1250,PureLeaf Skincare Lite,Beauty,Skincare,PureLeaf,289.0,120.49,2023-05-28
+P1251,Aromé Skincare Classic,Beauty,Skincare,Aromé,469.0,174.03,2022-12-23
+P1252,Aromé Skincare Classic,Beauty,Skincare,Aromé,1849.0,693.5,2023-10-12
+P1253,Aromé Skincare Classic,Beauty,Skincare,Aromé,259.0,106.09,2023-09-06
+P1254,Aromé Skincare Essential,Beauty,Skincare,Aromé,629.0,256.14,2023-10-13
+P1255,Glowra Haircare Pro,Beauty,Haircare,Glowra,209.0,85.59,2022-08-05
+P1256,Glowra Haircare Flex,Beauty,Haircare,Glowra,489.0,209.51,2022-08-03
+P1257,Glowra Haircare Pro,Beauty,Haircare,Glowra,659.0,261.2,2022-09-18
+P1258,Glowra Haircare Flex,Beauty,Haircare,Glowra,1289.0,501.32,2022-06-27
+P1259,Glowra Haircare Classic,Beauty,Haircare,Glowra,1659.0,703.31,2022-05-20
+P1260,PureLeaf Haircare Pro,Beauty,Haircare,PureLeaf,1279.0,,2023-06-17
+P1261,PureLeaf Haircare Classic,Beauty,Haircare,PureLeaf,769.0,278.68,2022-08-20
+P1262,PureLeaf Haircare Classic,Beauty,Haircare,PureLeaf,819.0,305.68,2023-04-28
+P1263,PureLeaf Haircare Prime,beauty ,Haircare,PureLeaf,1499.0,628.21,2022-08-08
+P1264,Aromé Haircare Classic,Beauty,Haircare,Aromé,1799.0,665.78,2023-06-05
+P1265,Aromé Haircare Prime,Beauty,Haircare,Aromé,459.0,171.59,2022-12-29
+P1266,Aromé Haircare Classic,Beauty,Haircare,Aromé,1109.0,399.6,2022-11-02
+P1267,Aromé Haircare Essential,beauty ,Haircare,Aromé,229.0,93.15,2022-05-16
+P1268,Aromé Haircare Essential,Beauty,Haircare,Aromé,429.0,184.65,2022-05-15
+P1269,Aromé Haircare Classic,beauty ,Haircare,Aromé,1159.0,442.57,2022-07-09
+P1270,Glowra Fragrance Essential,Beauty,Fragrance,Glowra,289.0,110.85,2023-03-23
+P1271,Glowra Fragrance Flex,beauty ,Fragrance,Glowra,1389.0,502.06,2022-05-25
+P1272,Glowra Fragrance Pro,Beauty,Fragrance,Glowra,1269.0,545.56,2023-09-04
+P1273,Glowra Fragrance Essential,Beauty,Fragrance,Glowra,659.0,266.42,2022-12-14
+P1274,Glowra Fragrance Prime,Beauty,Fragrance,Glowra,909.0,380.02,2022-09-30
+P1275,PureLeaf Fragrance Prime,Beauty,Fragrance,PureLeaf,1559.0,613.53,2023-01-13
+P1276,PureLeaf Fragrance Flex,Beauty,Fragrance,PureLeaf,1129.0,478.34,2022-05-21
+P1277,PureLeaf Fragrance Lite,Beauty,Fragrance,PureLeaf,1139.0,418.61,2023-11-25
+P1278,PureLeaf Fragrance Essential,Beauty,Fragrance,PureLeaf,1799.0,745.88,2023-04-14
+P1279,PureLeaf Fragrance Lite,Beauty,Fragrance,PureLeaf,469.0,175.54,2023-04-21
+P1280,PureLeaf Fragrance Flex,Beauty,Fragrance,PureLeaf,559.0,242.05,2022-06-02
+P1281,Aromé Fragrance Lite,Beauty,Fragrance,Aromé,579.0,242.42,2023-05-21
+P1282,Aromé Fragrance Lite,beauty ,Fragrance,Aromé,1779.0,714.02,2022-11-29
+P1283,Aromé Fragrance Prime,Beauty,Fragrance,Aromé,1529.0,646.21,2022-11-25
+P1284,Aromé Fragrance Classic,beauty ,Fragrance,Aromé,1219.0,527.0,2023-03-24
+P1285,Aromé Fragrance Prime,Beauty,Fragrance,Aromé,1759.0,647.29,2022-07-30
+P1286,Aromé Fragrance Prime,Beauty,Fragrance,Aromé,569.0,205.89,2023-04-01
+P1287,Carryall Bags Prime,Accessories,Bags,Carryall,1569.0,710.06,2022-05-23
+P1288,Carryall Bags Essential,Accessories,Bags,Carryall,1619.0,694.77,2022-10-18
+P1289,Carryall Bags Lite,Accessories,Bags,Carryall,2199.0,942.38,2023-06-04
+P1290,Tempo Bags Lite,Accessories,Bags,Tempo,3299.0,1301.54,2023-02-18
+P1291,Tempo Bags Lite,Accessories,Bags,Tempo,1569.0,610.36,2023-05-10
+P1292,Tempo Bags Prime,Accessories,Bags,Tempo,899.0,365.46,2023-06-10
+P1293,Tempo Bags Pro,Accessories,Bags,Tempo,3359.0,1297.61,2022-10-14
+P1294,ShadeLab Bags Lite,accessories ,Bags,ShadeLab,3129.0,,2022-09-29
+P1295,ShadeLab Bags Lite,Accessories,Bags,ShadeLab,969.0,404.41,2023-06-27
+P1296,ShadeLab Bags Classic,Accessories,Bags,ShadeLab,1199.0,,2023-02-08
+P1297,ShadeLab Bags Pro,Accessories,Bags,ShadeLab,3369.0,1413.71,2023-11-07
+P1298,Carryall Watches Pro,accessories ,Watches,Carryall,739.0,297.64,2023-07-22
+P1299,Carryall Watches Flex,Accessories,Watches,Carryall,2769.0,,2023-06-14
+P1300,Carryall Watches Flex,Accessories,Watches,Carryall,3449.0,1579.82,2022-12-18
+P1301,Carryall Watches Classic,Accessories,Watches,Carryall,619.0,249.81,2023-04-13
+P1302,Carryall Watches Classic,Accessories,Watches,Carryall,2109.0,947.04,2023-04-04
+P1303,Tempo Watches Essential,accessories ,Watches,Tempo,2079.0,,2022-12-16
+P1304,Tempo Watches Classic,Accessories,Watches,Tempo,899.0,383.94,2023-08-30
+P1305,Tempo Watches Prime,Accessories,Watches,Tempo,2679.0,1096.21,2022-08-04
+P1306,Tempo Watches Classic,Accessories,Watches,Tempo,1649.0,730.31,2023-06-17
+P1307,Tempo Watches Essential,Accessories,Watches,Tempo,1039.0,403.27,2022-09-25
+P1308,ShadeLab Watches Classic,Accessories,Watches,ShadeLab,3179.0,,2022-10-14
+P1309,ShadeLab Watches Pro,Accessories,Watches,ShadeLab,3019.0,1246.06,2022-12-15
+P1310,ShadeLab Watches Pro,accessories ,Watches,ShadeLab,1789.0,782.97,2023-08-19
+P1311,ShadeLab Watches Flex,Accessories,Watches,ShadeLab,3039.0,1235.36,2023-01-09
+P1312,ShadeLab Watches Pro,Accessories,Watches,ShadeLab,2039.0,812.67,2022-10-18
+P1313,ShadeLab Watches Flex,Accessories,Watches,ShadeLab,899.0,406.88,2023-11-12
+P1314,Carryall Sunglasses Pro,Accessories,Sunglasses,Carryall,1999.0,844.57,2022-09-15
+P1315,Carryall Sunglasses Prime,Accessories,Sunglasses,Carryall,2059.0,801.09,2023-02-26
+P1316,Carryall Sunglasses Pro,Accessories,Sunglasses,Carryall,789.0,330.19,2023-03-30
+P1317,Tempo Sunglasses Classic,Accessories,Sunglasses,Tempo,3349.0,1421.89,2023-09-10
+P1318,Tempo Sunglasses Pro,Accessories,Sunglasses,Tempo,1039.0,395.37,2023-08-31
+P1319,Tempo Sunglasses Flex,Accessories,Sunglasses,Tempo,769.0,311.45,2023-09-04
+P1320,Tempo Sunglasses Lite,Accessories,Sunglasses,Tempo,2279.0,938.12,2023-10-23
+P1321,Tempo Sunglasses Pro,Accessories,Sunglasses,Tempo,2049.0,944.68,2022-11-21
+P1322,Tempo Sunglasses Prime,accessories ,Sunglasses,Tempo,2939.0,1226.67,2022-08-24
+P1323,ShadeLab Sunglasses Prime,Accessories,Sunglasses,ShadeLab,3249.0,1241.8,2023-09-06
+P1324,ShadeLab Sunglasses Classic,Accessories,Sunglasses,ShadeLab,1459.0,627.82,2023-05-22
+P1325,ShadeLab Sunglasses Essential,Accessories,Sunglasses,ShadeLab,2729.0,1080.15,2022-09-06
+P1326,ShadeLab Sunglasses Essential,accessories ,Sunglasses,ShadeLab,3259.0,1406.84,2022-09-06
+P1327,ShadeLab Sunglasses Essential,Accessories,Sunglasses,ShadeLab,409.0,164.25,2023-03-28
+P1328,ShadeLab Sunglasses Lite,Accessories,Sunglasses,ShadeLab,589.0,229.03,2022-05-15

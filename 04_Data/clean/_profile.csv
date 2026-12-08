@@ -1,0 +1,6 @@
+table,raw_rows,columns,null_cells,clean_rows
+customers,9140,9,260,8953
+products,328,8,12,328
+orders,16828,12,12562,16485
+order_items,28213,6,0,28003
+returns,5001,8,64,4818

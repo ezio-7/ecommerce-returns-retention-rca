@@ -1,0 +1,10 @@
+return_reason,returns,pct_of_returns,cumulative_pct,refunds
+Size/Fit issue,1748,36.3,36.3,3974105.0
+Damaged/Defective,831,17.2,53.5,2491687.0
+Quality not as expected,556,11.5,65.1,1494831.0
+Changed mind,477,9.9,75.0,1181651.0
+Not as described,464,9.6,84.6,1156248.0
+Arrived late / No longer needed,251,5.2,89.8,580764.0
+Ordered multiple sizes/variants,228,4.7,94.5,433227.0
+Wrong item delivered,204,4.2,98.8,429505.0
+Not specified,59,1.2,100.0,126865.0

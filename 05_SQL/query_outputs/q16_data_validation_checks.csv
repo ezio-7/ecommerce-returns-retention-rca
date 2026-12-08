@@ -1,0 +1,9 @@
+check_name,issues
+Orphan order_items (no order),0
+Orphan returns (no item),0
+Refund > net sales,0
+Non-positive quantity,0
+Duplicate order_id,0
+Delivery before order date,0
+Return before order date,0
+Non-standard return reasons,0

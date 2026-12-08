@@ -1,0 +1,995 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "customers",
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "customer_name",
+            "dataType": "string",
+            "sourceColumn": "customer_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "email",
+            "dataType": "string",
+            "sourceColumn": "email",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "sourceColumn": "city",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state",
+            "dataType": "string",
+            "sourceColumn": "state",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "region",
+            "dataType": "string",
+            "sourceColumn": "region",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "signup_date",
+            "dataType": "dateTime",
+            "sourceColumn": "signup_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "acquisition_channel",
+            "dataType": "string",
+            "sourceColumn": "acquisition_channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "age_band",
+            "dataType": "string",
+            "sourceColumn": "age_band",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "first_order_date",
+            "dataType": "dateTime",
+            "sourceColumn": "first_order_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "cohort_month",
+            "dataType": "string",
+            "sourceColumn": "cohort_month",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "order_count",
+            "dataType": "int64",
+            "isDataTypeInferred": true,
+            "expression": "CALCULATE ( COUNTROWS ( orders ), ALLEXCEPT ( customers, customers[customer_id] ) ) + 0",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "cohort_quarter",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "FORMAT ( customers[first_order_date], \"yyyy\" ) & \"-Q\" & QUARTER ( customers[first_order_date] )",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "acquisition_coupon",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "\nVAR _first = customers[first_order_date]\nVAR _coupon = CALCULATE ( MAX ( orders[coupon_code] ), ALLEXCEPT ( customers, customers[customer_id] ), orders[order_date] = _first )\nRETURN IF ( ISBLANK ( _coupon ), \"NO COUPON\", _coupon )",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "repeat_90d",
+            "dataType": "int64",
+            "isDataTypeInferred": true,
+            "expression": "\nVAR _first = customers[first_order_date]\nVAR _next = CALCULATE ( MIN ( orders[order_date] ), ALLEXCEPT ( customers, customers[customer_id] ), orders[order_date] > _first )\nRETURN IF ( NOT ISBLANK ( _next ) && DATEDIFF ( _first, _next, DAY ) <= 90, 1, 0 )",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "first_order_experience",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "\nVAR _first = customers[first_order_date]\nVAR _late = CALCULATE ( MAX ( orders[is_late] ), ALLEXCEPT ( customers, customers[customer_id] ), orders[order_date] = _first )\nVAR _faulty =\n    CALCULATE (\n        COUNTROWS ( returns ),\n        ALLEXCEPT ( customers, customers[customer_id] ),\n        orders[order_date] = _first,\n        NOT returns[return_reason] IN { \"Changed mind\", \"Ordered multiple sizes/variants\" }\n    )\nRETURN\n    IF (\n        _first > DATE ( 2025, 3, 31 ),\n        \"5. Too recent to judge\",\n        SWITCH (\n            TRUE (),\n            _faulty > 0 && _late = 1, \"4. Late AND faulty return\",\n            _faulty > 0, \"3. Faulty return\",\n            _late = 1, \"2. Late delivery only\",\n            \"1. Smooth first order\"\n        )\n    )",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "segment",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "\nVAR _orders = CALCULATE ( DISTINCTCOUNT ( orders[order_id] ), ALLEXCEPT ( customers, customers[customer_id] ) )\nVAR _last = CALCULATE ( MAX ( orders[order_date] ), ALLEXCEPT ( customers, customers[customer_id] ) )\nVAR _recency = DATEDIFF ( _last, DATE ( 2025, 6, 30 ), DAY )\nVAR _items = CALCULATE ( COUNTROWS ( order_items ), ALLEXCEPT ( customers, customers[customer_id] ) )\nVAR _returned = CALCULATE ( COUNTROWS ( returns ), ALLEXCEPT ( customers, customers[customer_id] ) )\nVAR _rr = DIVIDE ( _returned, _items )\nRETURN\n    SWITCH (\n        TRUE (),\n        _rr >= 0.5, \"Serial Returners\",\n        _orders >= 3 && _recency <= 90, \"Champions\",\n        _orders >= 2 && _recency <= 180, \"Loyal\",\n        _orders >= 2, \"At Risk (lapsed repeaters)\",\n        _recency <= 90, \"New - Yet to Repeat\",\n        \"One-and-Done\"\n    )",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "customers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"customers.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    BlanksToNull = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(BlanksToNull, {{\"customer_id\", type text}, {\"customer_name\", type text}, {\"email\", type text}, {\"city\", type text}, {\"state\", type text}, {\"region\", type text}, {\"signup_date\", type date}, {\"acquisition_channel\", type text}, {\"age_band\", type text}, {\"first_order_date\", type date}, {\"cohort_month\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "products",
+        "columns": [
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "product_name",
+            "dataType": "string",
+            "sourceColumn": "product_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "sourceColumn": "category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "sub_category",
+            "dataType": "string",
+            "sourceColumn": "sub_category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "brand",
+            "dataType": "string",
+            "sourceColumn": "brand",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "unit_price",
+            "dataType": "double",
+            "sourceColumn": "unit_price",
+            "summarizeBy": "none",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "unit_cost",
+            "dataType": "double",
+            "sourceColumn": "unit_cost",
+            "summarizeBy": "none",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "launch_date",
+            "dataType": "dateTime",
+            "sourceColumn": "launch_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "products",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"products.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    BlanksToNull = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(BlanksToNull, {{\"product_id\", type text}, {\"product_name\", type text}, {\"category\", type text}, {\"sub_category\", type text}, {\"brand\", type text}, {\"unit_price\", type number}, {\"unit_cost\", type number}, {\"launch_date\", type date}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "orders",
+        "columns": [
+          {
+            "name": "order_id",
+            "dataType": "string",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "customer_id",
+            "dataType": "string",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_date",
+            "dataType": "dateTime",
+            "sourceColumn": "order_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "channel",
+            "dataType": "string",
+            "sourceColumn": "channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "payment_method",
+            "dataType": "string",
+            "sourceColumn": "payment_method",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "coupon_code",
+            "dataType": "string",
+            "sourceColumn": "coupon_code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "shipping_method",
+            "dataType": "string",
+            "sourceColumn": "shipping_method",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "warehouse",
+            "dataType": "string",
+            "sourceColumn": "warehouse",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "courier",
+            "dataType": "string",
+            "sourceColumn": "courier",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "promised_delivery_date",
+            "dataType": "dateTime",
+            "sourceColumn": "promised_delivery_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "actual_delivery_date",
+            "dataType": "dateTime",
+            "sourceColumn": "actual_delivery_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "order_status",
+            "dataType": "string",
+            "sourceColumn": "order_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_late",
+            "dataType": "double",
+            "sourceColumn": "days_late",
+            "summarizeBy": "none",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "is_late",
+            "dataType": "int64",
+            "sourceColumn": "is_late",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculated",
+            "name": "period",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "IF ( orders[order_date] < DATE ( 2024, 10, 1 ), \"1. Jan-Sep 2024\", \"2. Oct 2024-Jun 2025\" )",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "orders",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"orders.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    BlanksToNull = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(BlanksToNull, {{\"order_id\", type text}, {\"customer_id\", type text}, {\"order_date\", type date}, {\"channel\", type text}, {\"payment_method\", type text}, {\"coupon_code\", type text}, {\"shipping_method\", type text}, {\"warehouse\", type text}, {\"courier\", type text}, {\"promised_delivery_date\", type date}, {\"actual_delivery_date\", type date}, {\"order_status\", type text}, {\"days_late\", type number}, {\"is_late\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "order_items",
+        "columns": [
+          {
+            "name": "order_item_id",
+            "dataType": "string",
+            "sourceColumn": "order_item_id",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "order_id",
+            "dataType": "string",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "product_id",
+            "dataType": "string",
+            "sourceColumn": "product_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "quantity",
+            "dataType": "int64",
+            "sourceColumn": "quantity",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "unit_price",
+            "dataType": "double",
+            "sourceColumn": "unit_price",
+            "summarizeBy": "none",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "discount_pct",
+            "dataType": "double",
+            "sourceColumn": "discount_pct",
+            "summarizeBy": "none",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "gross_sales",
+            "dataType": "double",
+            "sourceColumn": "gross_sales",
+            "summarizeBy": "sum",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "net_sales",
+            "dataType": "double",
+            "sourceColumn": "net_sales",
+            "summarizeBy": "sum",
+            "formatString": "#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "order_items",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"order_items.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    BlanksToNull = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(BlanksToNull, {{\"order_item_id\", type text}, {\"order_id\", type text}, {\"product_id\", type text}, {\"quantity\", Int64.Type}, {\"unit_price\", type number}, {\"discount_pct\", type number}, {\"gross_sales\", type number}, {\"net_sales\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "returns",
+        "columns": [
+          {
+            "name": "return_id",
+            "dataType": "string",
+            "sourceColumn": "return_id",
+            "summarizeBy": "none",
+            "isKey": true
+          },
+          {
+            "name": "order_item_id",
+            "dataType": "string",
+            "sourceColumn": "order_item_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_id",
+            "dataType": "string",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "return_request_date",
+            "dataType": "dateTime",
+            "sourceColumn": "return_request_date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "return_reason",
+            "dataType": "string",
+            "sourceColumn": "return_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "return_status",
+            "dataType": "string",
+            "sourceColumn": "return_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "refund_amount",
+            "dataType": "double",
+            "sourceColumn": "refund_amount",
+            "summarizeBy": "sum",
+            "formatString": "#,0.00"
+          },
+          {
+            "name": "reverse_logistics_cost",
+            "dataType": "double",
+            "sourceColumn": "reverse_logistics_cost",
+            "summarizeBy": "sum",
+            "formatString": "#,0.00"
+          },
+          {
+            "type": "calculated",
+            "name": "root_cause",
+            "dataType": "string",
+            "isDataTypeInferred": true,
+            "expression": "\nVAR _reason = returns[return_reason]\nVAR _courier = RELATED ( orders[courier] )\nVAR _coupon = RELATED ( orders[coupon_code] )\nRETURN\n    SWITCH (\n        TRUE (),\n        _reason = \"Size/Fit issue\", \"A. Sizing & fit information\",\n        _reason = \"Damaged/Defective\" && _courier = \"SwiftShip\", \"B. Courier handling (SwiftShip)\",\n        _reason = \"Arrived late / No longer needed\", \"C. Late delivery\",\n        _reason = \"Not as described\", \"D. Listing accuracy (images/specs)\",\n        _reason = \"Ordered multiple sizes/variants\" || _coupon = \"FESTIVE50\", \"E. Promo-driven bracketing\",\n        _reason IN { \"Damaged/Defective\", \"Quality not as expected\" }, \"F. Product quality / QC\",\n        \"G. Other (changed mind, wrong item, n/a)\"\n    )",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "returns",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"returns.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    BlanksToNull = Table.TransformColumns(Promoted, {}, each if _ = \"\" then null else _),",
+                "    Typed = Table.TransformColumnTypes(BlanksToNull, {{\"return_id\", type text}, {\"order_item_id\", type text}, {\"order_id\", type text}, {\"return_request_date\", type date}, {\"return_reason\", type text}, {\"return_status\", type text}, {\"refund_amount\", type number}, {\"reverse_logistics_cost\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Date",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Date]",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd",
+            "isKey": true
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Year",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Year]",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "MonthStart",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[MonthStart]",
+            "summarizeBy": "none",
+            "formatString": "mmm yyyy"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month]",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthKey"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "MonthKey",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[MonthKey]",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Quarter",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Quarter]",
+            "summarizeBy": "none"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Period",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Period]",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Date",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "\nADDCOLUMNS (\n    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 6, 30 ) ),\n    \"Year\", YEAR ( [Date] ),\n    \"MonthStart\", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),\n    \"Month\", FORMAT ( [Date], \"MMM-yy\" ),\n    \"MonthKey\", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),\n    \"Quarter\", YEAR ( [Date] ) & \"-Q\" & QUARTER ( [Date] ),\n    \"Period\", IF ( [Date] < DATE ( 2024, 10, 1 ), \"1. Jan-Sep 2024\", \"2. Oct 2024-Jun 2025\" )\n)"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Cohort Offset",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "MonthNumber",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[MonthNumber]",
+            "summarizeBy": "none",
+            "formatString": "\"M+\"0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cohort Offset",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "SELECTCOLUMNS ( GENERATESERIES ( 1, 6, 1 ), \"MonthNumber\", [Value] )"
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "_",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[_]",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "ROW ( \"_\", 0 )"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Items Sold",
+            "expression": "COUNTROWS ( order_items )",
+            "displayFolder": "Volume",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Items Returned",
+            "expression": "COUNTROWS ( returns )",
+            "displayFolder": "Volume",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Orders",
+            "expression": "DISTINCTCOUNT ( order_items[order_id] )",
+            "displayFolder": "Volume",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Customer Count",
+            "expression": "COUNTROWS ( customers )",
+            "displayFolder": "Volume",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Net Sales",
+            "expression": "SUM ( order_items[net_sales] )",
+            "displayFolder": "Revenue",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Refunds",
+            "expression": "SUM ( returns[refund_amount] )",
+            "displayFolder": "Revenue",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Reverse Logistics Cost",
+            "expression": "SUM ( returns[reverse_logistics_cost] )",
+            "displayFolder": "Revenue",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Revenue After Refunds",
+            "expression": "[Net Sales] - [Refunds]",
+            "displayFolder": "Revenue",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Revenue Leakage",
+            "expression": "[Refunds] + [Reverse Logistics Cost]",
+            "displayFolder": "Revenue",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Revenue After Refunds (Cr)",
+            "expression": "FORMAT ( DIVIDE ( [Revenue After Refunds], 10000000 ), \"0.00\" ) & \" Cr\"",
+            "displayFolder": "Revenue"
+          },
+          {
+            "name": "Revenue Leakage (Lakh)",
+            "expression": "DIVIDE ( [Revenue Leakage], 100000 )",
+            "displayFolder": "Revenue",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "Revenue After Refunds (Lakh)",
+            "expression": "DIVIDE ( [Revenue After Refunds], 100000 )",
+            "displayFolder": "Revenue",
+            "formatString": "#,0.0"
+          },
+          {
+            "name": "AOV",
+            "expression": "DIVIDE ( [Net Sales], [Orders] )",
+            "displayFolder": "Revenue",
+            "formatString": "₹#,0"
+          },
+          {
+            "name": "Item Return Rate",
+            "expression": "DIVIDE ( [Items Returned], [Items Sold] )",
+            "displayFolder": "Returns",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Value Return Rate",
+            "expression": "DIVIDE ( [Refunds], [Net Sales] )",
+            "displayFolder": "Returns",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Item Return Rate vs Prev Month",
+            "expression": "VAR _cur = [Item Return Rate]\nVAR _prev = CALCULATE ( [Item Return Rate], DATEADD ( 'Date'[Date], -1, MONTH ) )\nRETURN _cur - _prev",
+            "displayFolder": "Returns",
+            "formatString": "+0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Return Share %",
+            "expression": "DIVIDE ( [Items Returned], CALCULATE ( [Items Returned], ALLSELECTED ( returns[return_reason] ) ) )",
+            "displayFolder": "Returns",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Returns Cumulative %",
+            "expression": "VAR _cur = [Items Returned]\nVAR _all = CALCULATE ( [Items Returned], ALLSELECTED ( returns[return_reason] ) )\nVAR _tbl = ADDCOLUMNS ( ALLSELECTED ( returns[return_reason] ), \"@n\", [Items Returned] )\nRETURN DIVIDE ( SUMX ( FILTER ( _tbl, [@n] >= _cur ), [@n] ), _all )",
+            "displayFolder": "Returns",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Damaged Return Rate",
+            "expression": "DIVIDE ( CALCULATE ( [Items Returned], returns[return_reason] = \"Damaged/Defective\" ), [Items Sold] )",
+            "displayFolder": "Returns",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Size Fit Share of Returns",
+            "expression": "DIVIDE ( CALCULATE ( [Items Returned], returns[return_reason] = \"Size/Fit issue\" ), [Items Returned] )",
+            "displayFolder": "Returns",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Brand Alert Flag",
+            "expression": "IF ( [Item Return Rate] > 0.30 && [Items Sold] >= 50, 1, 0 )",
+            "displayFolder": "Returns",
+            "formatString": "0"
+          },
+          {
+            "name": "Delivered Orders",
+            "expression": "CALCULATE ( COUNTROWS ( orders ), NOT ISBLANK ( orders[actual_delivery_date] ) )",
+            "displayFolder": "Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "On Time Orders",
+            "expression": "CALCULATE ( [Delivered Orders], orders[is_late] = 0 )",
+            "displayFolder": "Delivery",
+            "formatString": "#,0"
+          },
+          {
+            "name": "On Time Delivery %",
+            "expression": "DIVIDE ( [On Time Orders], [Delivered Orders] )",
+            "displayFolder": "Delivery",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "SLA Target",
+            "expression": "0.9",
+            "displayFolder": "Delivery",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Avg Days Late (when late)",
+            "expression": "CALCULATE ( AVERAGE ( orders[days_late] ), orders[is_late] = 1 )",
+            "displayFolder": "Delivery",
+            "formatString": "0.0"
+          },
+          {
+            "name": "SLA Status",
+            "expression": "IF ( ISBLANK ( [On Time Delivery %] ), BLANK (), IF ( [On Time Delivery %] < 0.90, \"⚠ Below SLA\", \"✔ Within SLA\" ) )",
+            "displayFolder": "Delivery"
+          },
+          {
+            "name": "Repeat Customers",
+            "expression": "CALCULATE ( COUNTROWS ( customers ), customers[order_count] >= 2 )",
+            "displayFolder": "Retention",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Repeat Purchase Rate",
+            "expression": "DIVIDE ( [Repeat Customers], [Customer Count] )",
+            "displayFolder": "Retention",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Repeat Within 90 Days %",
+            "expression": "VAR _eligible = FILTER ( customers, customers[first_order_date] <= DATE ( 2025, 3, 31 ) )\nRETURN DIVIDE ( SUMX ( _eligible, customers[repeat_90d] ), COUNTROWS ( _eligible ) )",
+            "displayFolder": "Retention",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Cohort Size",
+            "expression": "CALCULATE ( COUNTROWS ( customers ), REMOVEFILTERS ( 'Cohort Offset' ) )",
+            "displayFolder": "Retention",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Cohort Active Customers",
+            "expression": "VAR _n = SELECTEDVALUE ( 'Cohort Offset'[MonthNumber] )\nRETURN\n    COUNTROWS (\n        FILTER (\n            VALUES ( customers[customer_id] ),\n            VAR _cm = CALCULATE ( MIN ( customers[cohort_month] ) )\n            VAR _start = DATE ( VALUE ( LEFT ( _cm, 4 ) ), VALUE ( RIGHT ( _cm, 2 ) ), 1 )\n            VAR _from = EDATE ( _start, _n )\n            VAR _to = EOMONTH ( _from, 0 )\n            RETURN CALCULATE ( COUNTROWS ( orders ), orders[order_date] >= _from, orders[order_date] <= _to ) > 0\n        )\n    )",
+            "displayFolder": "Retention",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Cohort Retention %",
+            "expression": "VAR _n = SELECTEDVALUE ( 'Cohort Offset'[MonthNumber] )\nVAR _cm = MIN ( customers[cohort_month] )\nVAR _start = DATE ( VALUE ( LEFT ( _cm, 4 ) ), VALUE ( RIGHT ( _cm, 2 ) ), 1 )\nVAR _observable = EOMONTH ( EDATE ( _start, _n ), 0 ) <= DATE ( 2025, 6, 30 )\nRETURN IF ( _observable && NOT ISBLANK ( _n ), DIVIDE ( [Cohort Active Customers], [Cohort Size] ) )",
+            "displayFolder": "Retention",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Color Return Rate",
+            "expression": "IF ( [Item Return Rate] > 0.20, \"#DC3C3D\", \"#B9B9B9\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Color Brand Alert",
+            "expression": "IF ( [Brand Alert Flag] = 1, \"#F8CBAD\", \"#FFFFFF\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Color Experience",
+            "expression": "IF ( SELECTEDVALUE ( customers[first_order_experience] ) = \"1. Smooth first order\", \"#B9B9B9\", \"#DC3C3D\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Color Courier SLA",
+            "expression": "IF ( [On Time Delivery %] < 0.85, \"#DC3C3D\", \"#B9B9B9\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Color Quarter",
+            "expression": "IF ( SELECTEDVALUE ( customers[cohort_quarter] ) = \"2024-Q4\", \"#DC3C3D\", \"#B9B9B9\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Color Root Cause",
+            "expression": "IF ( LEFT ( SELECTEDVALUE ( returns[root_cause] ), 1 ) = \"G\", \"#B9B9B9\", \"#DC3C3D\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Cohort Cell Color",
+            "expression": "VAR _v = [Cohort Retention %]\nRETURN\n    SWITCH (\n        TRUE (),\n        ISBLANK ( _v ), BLANK (),\n        _v >= 0.20, \"#0E3D7E\",\n        _v >= 0.15, \"#1B64BE\",\n        _v >= 0.10, \"#519CED\",\n        _v >= 0.06, \"#9DC8F7\",\n        \"#CCE3FD\"\n    )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Cohort Font Color",
+            "expression": "IF ( [Cohort Retention %] >= 0.15, \"#FFFFFF\", \"#191919\" )",
+            "displayFolder": "Formatting"
+          },
+          {
+            "name": "Title Returns",
+            "expression": "\"Item return rate \" & FORMAT ( [Item Return Rate], \"0.0%\" ) & \" | \" & FORMAT ( [Items Returned], \"#,0\" ) & \" items returned\"",
+            "displayFolder": "Formatting"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "b6fa4972-27d9-58c1-92d1-fba8662ade33",
+        "fromTable": "order_items",
+        "fromColumn": "order_id",
+        "toTable": "orders",
+        "toColumn": "order_id"
+      },
+      {
+        "name": "4000e7c0-2893-51ff-9fc1-37dec1102444",
+        "fromTable": "order_items",
+        "fromColumn": "product_id",
+        "toTable": "products",
+        "toColumn": "product_id"
+      },
+      {
+        "name": "a51a40dd-ff5f-5bea-994a-40f125a1115c",
+        "fromTable": "orders",
+        "fromColumn": "customer_id",
+        "toTable": "customers",
+        "toColumn": "customer_id"
+      },
+      {
+        "name": "b5ea7855-1d9a-5d7d-9377-379c4ab37c74",
+        "fromTable": "returns",
+        "fromColumn": "order_item_id",
+        "toTable": "order_items",
+        "toColumn": "order_item_id"
+      },
+      {
+        "name": "8c289892-f429-5897-aae1-988597bf97e2",
+        "fromTable": "orders",
+        "fromColumn": "order_date",
+        "toTable": "Date",
+        "toColumn": "Date"
+      }
+    ],
+    "roles": [
+      {
+        "name": "Apparel Manager",
+        "modelPermission": "read",
+        "tablePermissions": [
+          {
+            "name": "products",
+            "filterExpression": "products[category] = \"Apparel\""
+          }
+        ]
+      },
+      {
+        "name": "Head of CX",
+        "modelPermission": "read"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:\\TrendNest\\04_Data\\clean\\\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"customers\", \"products\", \"orders\", \"order_items\", \"returns\"]"
+      },
+      {
+        "name": "PBIDesktopVersion",
+        "value": "2.130.0"
+      }
+    ]
+  }
+}
