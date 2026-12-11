@@ -38,6 +38,7 @@ Over 18 months, ₹1.25 Cr was lost to refunds and reverse logistics. **The top 
 | 8 | 25 UAT test cases, defect log, traceability matrix, sign-off | Excel | `08_UAT/UAT_Test_Cases.xlsx` |
 | 9 | Final business recommendation (14 slides) | PowerPoint | `09_Recommendation/Final_Recommendation.pptx` |
 | – | Resume bullets, LinkedIn text, interview prep | – | `10_Resume/Resume_and_Interview_Kit.md` |
+| – | Interview question bank: about 100 questions with full written answers and tested SQL | – | `10_Resume/Interview_Question_Bank.md` |
 
 ## Method
 
